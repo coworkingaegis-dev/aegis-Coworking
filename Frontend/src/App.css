@@ -6839,13 +6839,38 @@ html, body {
 
 
 
-/* ===== HERO: left-aligned paragraphs ===== */
-.hero-content p.hero-intro,
-.hero-content .hero-partner-block p {
-  text-align: left;
+/* ===== HERO: full-width justified paragraphs ===== */
+.hero-content {
+  width: 100%;
+  padding-left: 60px !important;
+  padding-right: 60px !important;
 }
 
-/* keep "View Desk Prices" and "Bayana Global Limited" on one line */
+.hero-content p.hero-intro,
+.hero-content .hero-partner-block {
+  max-width: 100%;
+}
+
+.hero-content p.hero-intro,
+.hero-content .hero-partner-block p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
 .hero-content .hero-partner-link {
   white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .hero-content {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-content {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
 }
