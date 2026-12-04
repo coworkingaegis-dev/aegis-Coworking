@@ -114,17 +114,11 @@ const faqs = [
     ),
   },
 
-    
-  {
+     {
     q: "Does a dedicated desk qualify for an ADGM licence application?",
     a: "Yes. A dedicated desk at Aegis Coworking meets ADGM's physical office requirement and includes a registered ADGM business address at Addax Tower, Al Reem Island. You can use it for your ADGM commercial or Tech Start-Up licence application. Dedicated desks start from AED 1,150 per month.",
-    aDisplay: (
-      <>
-        Yes. A{' '}
-        <Link to="/office-space" className="inline-link">dedicated desk</Link> at Aegis Coworking meets ADGM's physical office requirement and includes a registered ADGM business address at Addax Tower, Al Reem Island. You can use it for your ADGM commercial or Tech Start-Up licence application. Dedicated desks start from AED 1,150 per month.
-      </>
-    ),
-  },
+  }, 
+ 
 
     {
     q: "Which desk does a Tech Start-Up licence need?",
