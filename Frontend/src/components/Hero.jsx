@@ -91,8 +91,8 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
-import heroVideo from '../assets/hero_video_compressed.mp4'
-import heroPoster from '../assets/hero-poster.webp'
+import heroVideo from '../assets/aegis_addax_view.mp4'
+import heroPoster from '../assets/aegis-addax-view-poster.webp'
 
 function Hero() {
   const [loadVideo, setLoadVideo] = useState(false)
