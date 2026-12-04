@@ -6658,7 +6658,16 @@ html, body {
 
 /* Bayana partner line */
 .hero-content p.hero-intro {
-  margin-bottom: 18px;
+  max-width: 760px;
+  margin: 0 auto 16px;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+@media (max-width: 600px) {
+  .hero-content p.hero-intro {
+    font-size: 14.5px;
+  }
 }
 
 .hero-content p.hero-partner {
