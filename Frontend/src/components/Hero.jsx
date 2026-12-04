@@ -187,14 +187,14 @@ function Hero() {
           </p>
         </div>
 
-        <div className="hero-buttons">
+        {/* <div className="hero-buttons">
           <Link to="/contact">
             <button className="btn-secondary" aria-label="Book a coworking space tour in ADGM Addax Tower">
               BOOK TOUR
             </button>
           </Link>
 
-        </div>
+        </div> */}
       </div>
     </section>
   )
