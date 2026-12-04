@@ -154,8 +154,7 @@ function Hero() {
         </h1>
 
                 <p className="hero-intro">
-          Aegis Coworking is a modern business centre in Abu Dhabi, on the 38th floor of Addax Tower,
-          Al Reem Island, within Abu Dhabi Global Market (ADGM). We offer affordable coworking in ADGM
+          Aegis Coworking is #1 Affordable business centre in ADGM (Abu Dhabi Global Market), on the 38th floor of Addax Tower, Al Reem Island. We offer affordable coworking in ADGM
           for founders, freelancers, start-ups and growing teams who want a professional ADGM address
           without high costs. Choose a flexi desk, a dedicated desk in ADGM, a private office, a virtual
           office or a day pass from only AED 100. Every plan includes high-speed Wi-Fi, a fully serviced
