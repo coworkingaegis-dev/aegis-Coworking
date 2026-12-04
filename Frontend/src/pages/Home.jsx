@@ -40,12 +40,12 @@ const faqs = [
    },
 {
     q: "Does Aegis Coworking provide workspace in ADGM?",
-    a: "Yes. Aegis Coworking offers flexi desks, dedicated desks, private offices and meeting rooms in Addax Tower, ADGM. Desk and office plans include a registered ADGM business address.",
+    a: "Yes. Aegis Coworking offers flexi desk, dedicated desk, private office and meeting room in Addax Tower, ADGM. Desk and office plans include a registered ADGM business address.",
     aDisplay: (
       <>
-        Yes. Aegis Coworking offers flexi desks,{' '}
-        <Link to="/office-space" className="inline-link">dedicated desks</Link>,{' '}
-        <Link to="/private-office" className="inline-link">private offices</Link> and meeting rooms in Addax Tower, ADGM. Desk and office plans include a registered ADGM business address.
+        Yes. Aegis Coworking offers flexi desk,{' '}
+        <Link to="/office-space" className="inline-link">dedicated desk</Link>,{' '}
+        <Link to="/private-office" className="inline-link">private office</Link> and meeting room in Addax Tower, ADGM. Desk and office plans include a registered ADGM business address.
       </>
     ),
   },
@@ -126,14 +126,13 @@ const faqs = [
     ),
   },
 
-   {
+    {
     q: "Which desk does a Tech Start-Up licence need?",
-    a: "Most ADGM operating licences, including the Tech Start-Up licence, need a dedicated desk. A dedicated desk at Aegis gives you a fixed workstation and a registered ADGM business address for your application, from AED 1,150 per month. Read our guide to the ADGM Tech Start-Up licence and dedicated desk.",
+    a: "Most ADGM operating licences, including the Tech Start-Up licence, need a dedicated desk. A dedicated desk at Aegis gives you a fixed workstation and a registered ADGM business address for your application, from AED 1,150 per month.",
     aDisplay: (
       <>
-        Most ADGM operating licences, including the Tech Start-Up licence, need a dedicated desk. A{' '}
-        <Link to="/office-space" className="inline-link">dedicated desk at Aegis</Link> gives you a fixed workstation and a registered ADGM business address for your application, from AED 1,150 per month. Read our guide to the{' '}
-        <Link to="/blog/adgm-tech-startup-licence-dedicated-desk" className="inline-link">ADGM Tech Start-Up licence and dedicated desk</Link>.
+        Most ADGM operating licences, including the{' '}
+        <Link to="/blog/adgm-tech-startup-licence-dedicated-desk" className="inline-link">Tech Start-Up licence</Link>, need a dedicated desk. A dedicated desk at Aegis gives you a fixed workstation and a registered ADGM business address for your application, from AED 1,150 per month.
       </>
     ),
   },
