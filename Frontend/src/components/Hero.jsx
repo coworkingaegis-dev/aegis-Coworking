@@ -51,7 +51,7 @@ function Hero() {
       )}
       <div className="hero-overlay"></div>
       <div className="hero-content">
-        <h1>
+       <h1>
   COWORKING&nbsp;SPACE <br className="hero-line-break" />
   IN&nbsp;ADGM <span className="hero-city">ABU&nbsp;DHABI</span>
 </h1>
