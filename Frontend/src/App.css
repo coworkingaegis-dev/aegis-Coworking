@@ -6653,7 +6653,7 @@ html, body {
 }
 
 .hero-content {
-  padding: 130px 20px 60px !important;
+  padding: 160px 20px 60px !important;
 }
 
 /* Bayana partner line */
@@ -6886,6 +6886,6 @@ html, body {
 
 @media (max-width: 900px) {
   .hero-content {
-    padding-top: 105px !important;
+    padding-top: 125px !important;
   }
 }
