@@ -52,11 +52,11 @@ function Hero() {
       <div className="hero-overlay"></div>
       <div className="hero-content">
         <h1>
-          COWORKING&nbsp;SPACE <br className="hero-line-break" />
-          IN&nbsp;ADGM
-        </h1>
+  COWORKING&nbsp;SPACE <br className="hero-line-break" />
+  IN&nbsp;ADGM <span className="hero-city">ABU&nbsp;DHABI</span>
+</h1>
         <p className="hero-intro">
-          Aegis Coworking is a business centre in ADGM (Abu Dhabi Global Market), offers affordable hot desk, dedicated desk, private office, virtual office, meeting room and day pass in ADGM Abu Dhabi, with plans starting from AED 1,000.
+          Aegis Coworking is a business centre in ADGM (Abu Dhabi Global Market), offers affordable hot desk, dedicated desk, private office, virtual office, meeting room and day pass in ADGM , with plans starting from AED 1,000.
         </p>
                                 <p className="hero-partner">
           For company services in an affordable price, visit our partner company service provider,{' '}
