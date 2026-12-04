@@ -153,8 +153,20 @@ function Hero() {
           IN&nbsp;ADGM ABU&nbsp;DHABI
         </h1>
 
-        <p className="hero-intro">
-          Aegis Coworking is a modern business centre in Abu Dhabi, on the 38th floor of Addax Tower, Al Reem Island, within Abu Dhabi Global Market (ADGM). We offer affordable coworking in ADGM for founders, freelancers, start-ups and growing teams who want a professional ADGM address without high costs. Choose a flexi desk, a dedicated desk in ADGM, private office, a virtual office, or a day pass from only AED 100. Every plan includes high-speed Wi-Fi, a fully serviced shared office space and access to meeting rooms in Abu Dhabi, with no deposit and no joining fee. Our dedicated desk meets ADGM's physical office requirement and includes a registered ADGM business address for your licence application. If you're looking for the best value coworking space in ADGM, book a free tour of Addax Tower and find the plan that fits your business.
+                <p className="hero-intro">
+          Aegis Coworking is a modern business centre in Abu Dhabi, on the 38th floor of Addax Tower,
+          Al Reem Island, within Abu Dhabi Global Market (ADGM). We offer affordable coworking in ADGM
+          for founders, freelancers, start-ups and growing teams who want a professional ADGM address
+          without high costs. Choose a flexi desk, a dedicated desk in ADGM, a private office, a virtual
+          office or a day pass from only AED 100. Every plan includes high-speed Wi-Fi, a fully serviced
+          shared office space and access to meeting rooms in Abu Dhabi, with no deposit and no joining
+          fee. Our dedicated desk meets ADGM's physical office requirement and includes a registered
+          ADGM business address for your licence application. If you're looking for the best value
+          coworking space in ADGM, book a free tour of Addax Tower and find the plan that fits your
+          business.{' '}
+          <Link to="/pricing" className="hero-partner-link">
+            View Desk Prices
+          </Link>
         </p>
 
         <div className="hero-partner-block">
