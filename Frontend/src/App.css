@@ -6745,14 +6745,12 @@ html, body {
   white-space: nowrap;
 }
 .hero-line-break { display: none; }
-.hero-city { display: inline; }
 
 /* Mobile: 2 lines → COWORKING SPACE / IN ADGM ABU DHABI */
 @media (max-width: 768px) {
   .hero-content h1 {
     font-size: clamp(1.5rem, 7vw, 2.5rem);
-    white-space: nowrap;
+    margin-bottom: 28px;
   }
   .hero-line-break { display: inline; }
-  .hero-city { display: inline; }
 }
