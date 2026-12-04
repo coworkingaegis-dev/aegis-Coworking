@@ -6653,7 +6653,7 @@ html, body {
 }
 
 .hero-content {
-  padding: 150px 20px 60px !important;
+  padding: 110px 20px 60px !important;
 }
 
 /* Bayana partner line */
@@ -6747,11 +6747,13 @@ html, body {
 }
 
 
+
 /* Desktop: 1 line → COWORKING SPACE IN ADGM ABU DHABI */
 .hero-content h1 {
   font-size: clamp(2rem, 3.6vw, 4rem);
   line-height: 1.1;
   white-space: nowrap;
+  color: #e0b85a;
 }
 .hero-line-break { display: none; }
 
@@ -6872,5 +6874,17 @@ html, body {
   .hero-content {
     padding-left: 18px !important;
     padding-right: 18px !important;
+  }
+}
+
+
+/* ===== HERO: less space above the title ===== */
+.hero-video-wrap {
+  align-items: flex-start;
+}
+
+@media (max-width: 900px) {
+  .hero-content {
+    padding-top: 90px !important;
   }
 }
