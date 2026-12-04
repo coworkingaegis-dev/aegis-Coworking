@@ -6736,3 +6736,23 @@ html, body {
     max-width: 36px;
   }
 }
+
+
+/* Desktop: 1 line → COWORKING SPACE IN ADGM ABU DHABI */
+.hero-content h1 {
+  font-size: clamp(2rem, 3.6vw, 4rem);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.hero-line-break { display: none; }
+.hero-city { display: inline; }
+
+/* Mobile: 3 lines → COWORKING SPACE / IN ADGM / ABU DHABI */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+    white-space: normal;
+  }
+  .hero-line-break { display: inline; }
+  .hero-city { display: block; }
+}
