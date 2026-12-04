@@ -6836,3 +6836,16 @@ html, body {
     text-align: center;
   }
 }
+
+
+
+/* ===== HERO: left-aligned paragraphs ===== */
+.hero-content p.hero-intro,
+.hero-content .hero-partner-block p {
+  text-align: left;
+}
+
+/* keep "View Desk Prices" and "Bayana Global Limited" on one line */
+.hero-content .hero-partner-link {
+  white-space: nowrap;
+}
