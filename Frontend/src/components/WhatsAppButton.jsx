@@ -1,3 +1,4 @@
+import { trackWhatsApp } from '../utils/trackWhatsApp'
 const WHATSAPP_NUMBER = '971503926316' // +971 50 392 6316, no + or spaces for wa.me
 
 function WhatsAppButton() {
@@ -9,6 +10,7 @@ function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       className="whatsapp-float"
+            onClick={() => trackWhatsApp('floating_button')}
       aria-label="Chat with Aegis Coworking on WhatsApp"
     >
       <svg viewBox="0 0 32 32" width="30" height="30" fill="currentColor" aria-hidden="true">
