@@ -242,7 +242,7 @@ const toggleWhatWeOffer = () => {
         
         <li><Link to="/contact" onClick={closeAll}>Contact Us</Link></li>
          <li className="nav-mobile-phone">
-   <a href={PHONE_TEL}     onClick={handleWhatsAppClick}>
+   <a href={PHONE_TEL} onClick={handlePhoneClick}>
         {PHONE_DISPLAY}
   </a>
 </li>
