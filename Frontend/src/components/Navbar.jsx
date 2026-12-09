@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import aegisLogo from '../assets/aegis-logo-transparent.png'
+import { trackWhatsApp } from '../utils/trackWhatsApp'
 
 const PHONE_TEL = 'tel:+971503926316'
 const PHONE_DISPLAY = '+971 50 392 6316'
@@ -137,6 +138,12 @@ function Navbar() {
     closeAll()
   }
 
+  // WhatsApp click: opens WhatsApp and records a Google Ads conversion + GA4 event.
+  const handleWhatsAppClick = () => {
+    trackWhatsApp('navbar')
+    closeAll()
+  }
+
   const toggleWhoWeServe = () => {
   setDropdownOpen(false)
   setWhoWeServeOpen(prev => !prev)
@@ -235,7 +242,7 @@ const toggleWhatWeOffer = () => {
         
         <li><Link to="/contact" onClick={closeAll}>Contact Us</Link></li>
          <li className="nav-mobile-phone">
-   <a href={PHONE_TEL} onClick={handlePhoneClick}>
+   <a href={PHONE_TEL}     onClick={handleWhatsAppClick}>
         {PHONE_DISPLAY}
   </a>
 </li>
@@ -250,7 +257,7 @@ const toggleWhatWeOffer = () => {
        <a
  href={WHATSAPP_URL}
     className="nav-phone"
-    onClick={handlePhoneClick}
+    onClick={handleWhatsAppClick}
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Chat with Aegis Coworking on WhatsApp"
