@@ -73,7 +73,7 @@ function Footer() {
         <p>Timings: 9:00 AM - 6:00 PM</p>
       </div>
       <div className="footer-bottom">
-        <p>© 2026 Aegis Coworking. Aegis is an ADGM-licensed workspace provider and does not issue Government licenses or other official documents.</p>
+        <p>© 2026 Aegis Coworking. Aegis is an ADGM-licensed workspace provider (License No.39469) and does not issue Government licenses. This website is not operated  by Abu Dhabi Global Market or any of its authorities.</p>
        <p>Terms & Conditions&nbsp;&nbsp;·&nbsp;&nbsp;<Link to="/privacy-policy">Privacy Policy</Link></p>
       </div>
     </footer>
