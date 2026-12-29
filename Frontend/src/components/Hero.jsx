@@ -185,10 +185,10 @@ function HeroNewYear() {
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6" />
             </svg>
-            <p>
+            {/* <p>
               <strong>Company setup with Bayana Global Limited</strong>
               ADGM company formation, licence, AccessRP lease and visa support.
-            </p>
+            </p> */}
           </div>
 
           <div className="nyh-buttons">
