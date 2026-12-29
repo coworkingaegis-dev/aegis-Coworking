@@ -3,24 +3,32 @@ import './AdgmIntro.css'
 
 const points = [
   {
+    title: 'Same-Day Lease Agreement',
+    text: 'Once your documents are approved, your lease is ready the same day.',
+  },
+  {
+    title: 'Fast, Simple Onboarding',
+    text: 'One team looks after you from your first enquiry to your first day.',
+  },
+  {
+    title: '100% Saving on Office Setup Cost',
+    text: 'No fit-out, furniture or internet to pay for. Your space is ready to use.',
+  },
+  {
+    title: 'Transparent Pricing, No Hidden Fees',
+    text: 'You see every cost upfront, including the one-time due diligence fee.',
+  },
+  {
     title: 'AccessRP Lease Registration',
-    text: 'We register your ADGM lease on AccessRP, ready for your licence application or renewal.',
+    text: 'We register your ADGM lease on AccessRP as soon as your licence is issued.',
   },
   {
     title: 'Registered ADGM Business Address',
     text: 'A professional office address in Addax Tower, Al Reem Island.',
   },
   {
-    title: 'Same-Day Lease Agreement',
-    text: 'Your dedicated desk lease is issued the same day, once your documents are approved.',
-  },
-  {
-    title: 'Fast, Simple Onboarding',
-    text: 'One team takes you from enquiry to a ready desk without unnecessary delays.',
-  },
-  {
     title: 'Professional Support',
-    text: 'Clear guidance on ADGM workspace, company setup and visa requirements.',
+    text: 'Clear guidance on your workspace, company setup and visa requirements.',
   },
 ]
 
