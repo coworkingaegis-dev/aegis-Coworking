@@ -195,8 +195,9 @@ function Home() {
 </Helmet>
       <Navbar />
       <Hero />
+        <AdgmIntro />
       <Reveal><Services /></Reveal>
-              <AdgmIntro />
+              
             {/* <Reveal delay={0.1}><CompanySetup /></Reveal> */}
 
            
