@@ -71,7 +71,7 @@ function AdgmIntro() {
         </div>
 
         <div className="adgm-intro-box adgm-intro-side">
-          <h3>Discover Why ADGM Businesses Choose Aegis Coworking</h3>
+          <h3>Trusted by ADGM Businesses – What Makes Aegis Coworking Different?</h3>
           <ul>
             {points.map((p) => (
               <li key={p.title}>
