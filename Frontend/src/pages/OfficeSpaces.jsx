@@ -206,13 +206,13 @@ function OfficeSpaces() {
         <title>Office Space for Rent in ADGM, Addax Tower from AED 1,000</title>
       <meta name="description" content="Office space in ADGM from AED 1,000: Flexi Desk (hot desk) AED 1,000, Dedicated Desk AED 1,150. Offices for rent in Addax Tower, Al Reem Island." />
         <link rel="canonical" href="https://www.aegiscoworking.ae/office-space" />
-       <meta property="og:title" content="Office Space for Rent in ADGM, Addax Tower from AED 1,000" />
+       <meta property="og:title" content="Coworking in ADGM, Addax Tower from AED 1,000" />
        <meta property="og:description" content="Office space in ADGM from AED 1,000: Flexi Desk (hot desk) AED 1,000, Dedicated Desk AED 1,150. Offices for rent in Addax Tower, Al Reem Island." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.aegiscoworking.ae/office-space" />
 <meta property="og:image" content="https://www.aegiscoworking.ae/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Office Space for Rent in ADGM, Addax Tower from AED 1,000" />
+<meta name="twitter:title" content="Coworking in ADGM, Addax Tower from AED 1,000" />
 <meta name="twitter:description" content="Office space in ADGM from AED 1,000: Flexi Desk (hot desk) AED 1,000, Dedicated Desk AED 1,150. Offices for rent in Addax Tower, Al Reem Island." />
 <meta name="twitter:image" content="https://www.aegiscoworking.ae/og-image.jpg" />
 <script type="application/ld+json">
@@ -288,7 +288,7 @@ function OfficeSpaces() {
       </Helmet>
       <Navbar />
      <PageHero
-  title="OFFICE SPACE IN ADGM"
+  title="COWORKING IN ADGM"
   subtitle="Dedicated & Flexi Desks in ADGM starting from AED 1,000 /month"
   description="ADGM-ready workspace & business center at Addax Tower, Al Reem Island — with 24/7 access, meeting-room access and a professional business address."
 />
