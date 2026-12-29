@@ -1,8 +1,10 @@
 {
     "redirects": [
-    { "source": "/offices", "destination": "/office-space", "permanent": true },
-    { "source": "/office-spaces", "destination": "/office-space", "permanent": true },
-    { "source": "/office-solutions", "destination": "/office-space", "permanent": true },
+   { "source": "/office-space", "destination": "/coworking", "permanent": true },
+{ "source": "/office-space/", "destination": "/coworking", "permanent": true },
+{ "source": "/offices", "destination": "/coworking", "permanent": true },
+{ "source": "/office-spaces", "destination": "/coworking", "permanent": true },
+{ "source": "/office-solutions", "destination": "/coworking", "permanent": true },
     { "source": "/membership", "destination": "/pricing", "permanent": true },
     { "source": "/presentation-room", "destination": "/meeting-room", "permanent": true },
     { "source": "/blog/9", "destination": "/blog/adgm-license-workspace-questions-before-applying", "permanent": true },
