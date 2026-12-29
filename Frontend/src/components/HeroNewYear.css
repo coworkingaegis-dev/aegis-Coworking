@@ -1,31 +1,52 @@
-/* Night sky */
 .hero.hero-newyear {
   min-height: 0;
-  justify-content: center;
-  align-items: flex-start;
-  background: linear-gradient(180deg, #050917 0, #060b1b 380px, #0d2338 62%, #1d5566 100%);
+  background: #f7f5f0;
 }
 .hero-newyear::before,
 .hero-newyear::after {
   display: none !important;
 }
+.hero.hero-newyear .hero-content {
+  max-width: 100%;
+  padding: 0 !important;
+}
 
-/* Skyline and snow, behind the text */
-.hero-newyear .ny-scene {
+/* NIGHT PART: heading and GIF */
+.hero-newyear .hero-top {
+  position: relative;
+  overflow: hidden;
+  padding: 118px 20px 24px;
+  background: #050917;
+  text-align: center;
+}
+.hero-newyear .hero-content h1 {
+  position: relative;
+  margin: 0 0 12px;
+  color: #fffaf0;
+  font-size: clamp(2.2rem, 4.2vw, 3.9rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  text-align: center;
+}
+.hero-newyear .ny-banner {
+  position: relative;
+  line-height: 0;
+}
+.hero-newyear .ny-banner-img {
+  display: inline-block;
+  width: min(100%, 780px, max(320px, 88vh));
+  height: auto;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent), linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent), linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+/* Snow, only in the night part */
+.hero-newyear .ny-snow-box {
   position: absolute;
   inset: 0;
-  z-index: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-.hero-newyear .ny-skyline {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 150px;
-  object-fit: cover;
-  object-position: center bottom;
 }
 .hero-newyear .ny-snow {
   position: absolute;
@@ -40,10 +61,8 @@
   background-image:
     radial-gradient(circle at 60px 46px, #fff 0 1px, transparent 2px),
     radial-gradient(circle at 208px 143px, #fff 0 1.4px, transparent 2.2px),
-    radial-gradient(circle at 285px 164px, #fff 0 1px, transparent 2px),
     radial-gradient(circle at 129px 301px, #fff 0 1.4px, transparent 2.2px),
     radial-gradient(circle at 340px 376px, #fff 0 1px, transparent 2px),
-    radial-gradient(circle at 75px 330px, #fff 0 1px, transparent 2px),
     radial-gradient(circle at 390px 40px, #fff 0 1px, transparent 2px);
   animation: ny-snow-far 26s linear infinite;
 }
@@ -54,10 +73,8 @@
   background-image:
     radial-gradient(circle at 66px 32px, #fff 0 2.6px, transparent 3.4px),
     radial-gradient(circle at 273px 243px, #fff 0 2px, transparent 2.8px),
-    radial-gradient(circle at 389px 120px, #fff 0 2.6px, transparent 3.4px),
     radial-gradient(circle at 44px 356px, #fff 0 3.2px, transparent 4px),
-    radial-gradient(circle at 520px 440px, #fff 0 3.2px, transparent 4px),
-    radial-gradient(circle at 220px 517px, #fff 0 2px, transparent 2.8px);
+    radial-gradient(circle at 520px 440px, #fff 0 3.2px, transparent 4px);
   animation: ny-snow-near 19s linear infinite;
 }
 @keyframes ny-snow-far {
@@ -67,78 +84,51 @@
   to { transform: translateY(560px); }
 }
 
-/* GIF, heading and paragraphs */
-.hero-newyear .hero-content {
-  max-width: 100%;
-  margin: 0 auto;
-  padding-top: 82px !important;
-  padding-bottom: 180px !important;
-  text-align: center;
-}
-.hero-newyear .ny-banner {
-  line-height: 0;
-}
-.hero-newyear .ny-banner-img {
-  display: inline-block;
-  width: min(100%, 780px, max(320px, 88vh));
-  height: auto;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
-}
-.hero-newyear .hero-content h1 {
-  margin: 6px 0 24px;
-  color: #fffaf0;
-  font-size: clamp(2.2rem, 4.2vw, 3.9rem);
-  font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -2px;
-  text-align: center;
+/* PLAIN PART: all paragraphs */
+.hero-newyear .hero-text {
+  padding: 44px 60px 52px;
+  background: #f7f5f0;
 }
 .hero-newyear .hero-content p.hero-intro,
 .hero-newyear .hero-content .hero-partner-block p {
   max-width: 100%;
-  margin: 0 auto 16px;
+  margin: 0 0 16px;
   padding: 0;
-  color: #e3edf5 !important;
+  color: #333 !important;
   font-size: 16px;
   font-weight: 400;
   line-height: 1.75;
   text-align: justify;
-  text-align-last: center;
   text-shadow: none;
 }
 .hero-newyear .hero-content .hero-partner-block {
-   max-width: 100%;
-  margin: 0 auto;
+  max-width: 100%;
+  margin: 0;
 }
-.hero-newyear .hero-partner-block .hero-partner-link {
-  color: #ffd98a;
+.hero-newyear .hero-content .hero-partner-link {
+  color: #1f5c46;
 }
 
 /* Tablet and mobile */
 @media (max-width: 900px) {
-  .hero-newyear .hero-content {
-    padding-top: 98px !important;
-    padding-bottom: 130px !important;
+  .hero-newyear .hero-top {
+    padding: 122px 0 12px;
   }
-  .hero-newyear .ny-banner {
-    margin: 0 -18px;
-  }
-  .hero-newyear .ny-skyline {
-    height: 105px;
+  .hero-newyear .hero-content h1 {
+    margin: 0 0 8px;
+    font-size: clamp(1.6rem, 7.8vw, 3rem);
+    letter-spacing: -1px;
   }
   .hero-newyear .hero-line-break {
     display: inline;
   }
-  .hero-newyear .hero-content h1 {
-    margin: 10px 0 18px;
-    font-size: clamp(1.6rem, 7.8vw, 3rem);
-    letter-spacing: -1px;
+  .hero-newyear .hero-text {
+    padding: 28px 20px 32px;
   }
-   .hero-newyear .hero-content p.hero-intro,
+  .hero-newyear .hero-content p.hero-intro,
   .hero-newyear .hero-content .hero-partner-block p {
     font-size: 15px;
     line-height: 1.7;
-    text-align: center;
+    text-align: left;
   }
 }
