@@ -1,16 +1,16 @@
 .how-works {
-  padding: 84px 60px;
+  padding: 48px 40px;
   background: #fff;
 }
 .how-works-head {
   max-width: 720px;
-  margin: 0 auto 48px;
+  margin: 0 auto 28px;
   text-align: center;
 }
 .how-works-head h2 {
-  margin: 14px 0 12px;
+  margin: 10px 0 8px;
   color: #1a1a1a;
-  font-size: 32px;
+  font-size: 28px;
   font-weight: 800;
   line-height: 1.25;
   letter-spacing: -0.5px;
@@ -24,7 +24,7 @@
 .how-works-grid {
   display: grid;
   grid-template-columns: 1fr 1.1fr;
-  gap: 56px;
+  gap: 44px;
   max-width: 1200px;
   margin: 0 auto;
 }
@@ -41,10 +41,10 @@
 }
 .how-works-side img {
   display: block;
-  flex: 1;
+  flex: 1 1 0px;
   width: 100%;
-  height: auto;
-  min-height: 0;
+  height: 0;
+  min-height: 260px;
   object-fit: cover;
 }
 .how-works-card {
@@ -52,7 +52,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding: 26px 28px;
+  padding: 18px 24px;
   color: #fff;
   text-align: left;
 }
@@ -68,7 +68,7 @@
 }
 .how-works-card a {
   flex: none;
-  padding: 14px 26px;
+  padding: 12px 24px;
   border-radius: 999px;
   background: #fff;
   color: #1f5c46;
@@ -94,7 +94,7 @@
   position: relative;
   display: flex;
   gap: 22px;
-  padding-bottom: 26px;
+  padding-bottom: 16px;
 }
 .how-works-steps li:last-child {
   padding-bottom: 0;
@@ -102,9 +102,9 @@
 .how-works-steps li:not(:last-child)::before {
   content: '';
   position: absolute;
-  top: 48px;
+  top: 42px;
   bottom: 0;
-  left: 23px;
+  left: 20px;
   width: 2px;
   background: #cfe0d8;
 }
@@ -113,25 +113,25 @@
   display: grid;
   flex: none;
   place-items: center;
-  width: 48px;
-  height: 48px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   background: #1f5c46;
   color: #fff;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
 }
 .how-works-steps h3 {
-  margin: 4px 0 6px;
+  margin: 2px 0 3px;
   color: #1a1a1a;
-  font-size: 19px;
+  font-size: 17.5px;
   font-weight: 700;
 }
 .how-works-steps p {
   margin: 0;
   color: #5c5c5c;
-  font-size: 15.5px;
-  line-height: 1.7;
+  font-size: 15px;
+  line-height: 1.55;
 }
 
 /* Tablet and mobile */
@@ -142,6 +142,11 @@
   .how-works-grid {
     grid-template-columns: 1fr;
     gap: 36px;
+  }
+  .how-works-side img {
+    flex: none;
+    height: auto;
+    min-height: 0;
   }
 }
 @media (max-width: 600px) {
@@ -168,19 +173,7 @@
   .how-works-steps li {
     gap: 16px;
   }
-  .how-works-number {
-    width: 42px;
-    height: 42px;
-    font-size: 16px;
-  }
-  .how-works-steps li:not(:last-child)::before {
-    top: 42px;
-    left: 20px;
-  }
   .how-works-steps h3 {
     font-size: 17px;
-  }
-  .how-works-steps p {
-    font-size: 15px;
   }
 }
