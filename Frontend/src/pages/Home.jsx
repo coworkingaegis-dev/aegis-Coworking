@@ -7,6 +7,8 @@ import Services from '../components/Services'
 import AdgmIntro from '../components/AdgmIntro'
 // import CompanySetup from '../components/CompanySetup'
 import WhyChooseUs from '../components/WhyChooseUs'
+import HowItWorks from '../components/HowItWorks'
+import SetupSupport from '../components/SetupSupport'
 import ImageBanner from '../components/ImageBanner'
 import Testimonials from '../components/Testimonials'
 import Amenities from '../components/Amenities'
@@ -200,6 +202,8 @@ function Home() {
            
       
       <Reveal delay={0.1}><WhyChooseUs /></Reveal>
+        <HowItWorks />
+<SetupSupport />
       <Reveal delay={0.1}>
         <ImageBanner image={homeBannerImage} alt="Aegis Coworking workspace with Abu Dhabi skyline view in ADGM" width={1024} height={683} />
       </Reveal>
