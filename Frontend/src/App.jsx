@@ -18,6 +18,7 @@ import About from './pages/About'
 import NotFound from './pages/NotFound'
 import './App.css'
 import PrivacyPolicy from './pages/PrivacyPolicy'
+import TermsAndConditions from './pages/TermsAndConditions'
 import ThankYou from './pages/ThankYou'
 import AddaxTower from './pages/AddaxTower'
 
@@ -105,6 +106,7 @@ function App() {
      
               <Route path="/about" element={<About />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
         <Route path="/thank-you" element={<ThankYou />} />
         
         <Route path="*" element={<NotFound />} />
