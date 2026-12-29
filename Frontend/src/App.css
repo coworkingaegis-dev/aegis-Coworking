@@ -7071,3 +7071,10 @@ html, body {
     margin: 0;
   }
 }
+
+
+
+.footer-bottom a {
+  color: #fff;
+  text-decoration: underline;
+}
