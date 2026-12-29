@@ -14,7 +14,7 @@ const faqs = [
     q: "What is the cheapest coworking option in ADGM?",
        a: (
       <>
-        The <Link to="/office-space">Flexi Desk</Link> is our most affordable coworking option, starting from AED 1,000 per month. It provides access to a professional coworking space in ADGM with high-speed internet and meeting room credits. If you need an ADGM licence, read the{' '}
+        The <Link to="/coworking">Flexi Desk</Link>  is our most affordable coworking option, starting from AED 1,000 per month. It provides access to a professional coworking space in ADGM with high-speed internet and meeting room credits. If you need an ADGM licence, read the{' '}
         <Link to="/blog/low-cost-office-adgm-budget-friendly-workspace-solutions-in-abu-dhabi" className="inline-link">cheapest way to meet ADGM's office requirement</Link>.
       </>
     ),
@@ -24,7 +24,7 @@ const faqs = [
     q: "Does the dedicated desk include an ADGM business address?",
     a: (
       <>
-        Yes. The <Link to="/office-space">Dedicated Desk</Link> includes an ADGM-eligible business address, 24/7 access, lockable storage, and a dedicated workspace.
+        Yes. The <Link to="/coworking">Dedicated Desk</Link> includes an ADGM-eligible business address, 24/7 access, lockable storage, and a dedicated workspace.
       </>
     ),
     plainText: "Yes. The Dedicated Desk includes an ADGM-eligible business address, 24/7 access, lockable storage, and a dedicated workspace.",
@@ -56,7 +56,7 @@ const faqs = [
     q: "What are ADGM's flexi desk requirements?",
     a: (
       <>
-        ADGM businesses need a qualifying registered office arrangement within ADGM. At Aegis Coworking, our <Link to="/office-space">Dedicated Desk</Link> plan provides a permanent workspace together with a registered ADGM business address. This makes Aegis a suitable, lower-cost option for businesses that need an ADGM registered office. Aegis is located in Addax Tower on Al Reem Island, within the ADGM jurisdiction.
+        ADGM businesses need a qualifying registered office arrangement within ADGM. At Aegis Coworking, our <Link to="/coworking">Dedicated Desk</Link> plan provides a permanent workspace together with a registered ADGM business address. This makes Aegis a suitable, lower-cost option for businesses that need an ADGM registered office. Aegis is located in Addax Tower on Al Reem Island, within the ADGM jurisdiction.
       </>
     ),
     plainText: "ADGM businesses need a qualifying registered office arrangement within ADGM. At Aegis Coworking, our Dedicated Desk plan provides a permanent workspace together with a registered ADGM business address. Aegis is located in Addax Tower on Al Reem Island, within the ADGM jurisdiction.",
@@ -76,7 +76,7 @@ const faqs = [
     q: "Hot desk vs flexi desk vs dedicated desk in ADGM — what's the difference?",
     a: (
       <>
-               A hot desk at Aegis Coworking is a <Link to="/office-space">flexible</Link> shared workspace and is ideal for individuals or businesses that do not require ADGM's registered business address. A Dedicated Desk provides your own permanent workspace together with a registered ADGM business address and is designed for businesses that need an ADGM flexi desk arrangement. In simple terms, a hot desk is primarily for flexible working, while a dedicated desk is a stronger option when you need both workspace and an ADGM registered office address. 
+               A hot desk at Aegis Coworking is a <Link to="/coworking">flexible</Link> shared workspace and is ideal for individuals or businesses that do not require ADGM's registered business address. A Dedicated Desk provides your own permanent workspace together with a registered ADGM business address and is designed for businesses that need an ADGM flexi desk arrangement. In simple terms, a hot desk is primarily for flexible working, while a dedicated desk is a stronger option when you need both workspace and an ADGM registered office address. 
        
       </>
     ),
