@@ -44,7 +44,7 @@ const faqs = [
     aDisplay: (
       <>
         Yes. Aegis Coworking offers flexi desk,{' '}
-        <Link to="/office-space" className="inline-link">dedicated desk</Link>,{' '}
+       <Link to="/coworking" className="inline-link">dedicated desk</Link>,{' '}
         <Link to="/private-office" className="inline-link">private office</Link> and meeting room in Addax Tower, ADGM. Desk and office plans include a registered ADGM business address.
       </>
     ),
@@ -57,7 +57,7 @@ const faqs = [
       <>
         The{' '}
         <Link to="/day-pass" className="inline-link">Coworking Day Pass</Link> is the lowest-cost way to work from Aegis — AED 100 for 9am–6pm access, or AED 150 for 24-hour access, with no lease or commitment required. Need a fixed workstation and business address? Choose a{' '}
-        <Link to="/office-space" className="inline-link">dedicated desk</Link>. Read our guide to{' '}
+       <Link to="/coworking" className="inline-link">dedicated desk</Link>. Read our guide to{' '}
         <Link to="/blog/low-cost-office-adgm-budget-friendly-workspace-solutions-in-abu-dhabi" className="inline-link">low-cost office options in ADGM</Link>.
       </>
     ),
@@ -81,7 +81,7 @@ const faqs = [
     aDisplay: (
       <>
         Most new businesses choose a{' '}
-        <Link to="/office-space" className="inline-link">dedicated desk</Link> for a fixed workstation and registered ADGM business address. Freelancers and visiting teams often prefer a flexi desk.{' '}
+       <Link to="/coworking" className="inline-link">dedicated desk</Link> for a fixed workstation and registered ADGM business address. Freelancers and visiting teams often prefer a flexi desk.{' '}
         <Link to="/contact" className="inline-link">Book a free tour</Link> of Addax Tower and our team will help you pick the right plan.
       </>
     ),
