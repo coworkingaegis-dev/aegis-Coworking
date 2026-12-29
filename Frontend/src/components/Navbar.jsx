@@ -1,7 +1,7 @@
 
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import aegisLogo from '../assets/aegis-logo-transparent.png'
+import aegisLogo from '../assets/aegis-coworking-logo.webp'
 import { trackWhatsApp } from '../utils/trackWhatsApp'
 
 const PHONE_TEL = 'tel:+971503926316'
@@ -166,10 +166,14 @@ const toggleWhatWeOffer = () => {
     <nav className="navbar">
 <div className="logo-wrap">
   <Link to="/" className="logo-link" onClick={closeAll}>
-    <div className="logo">
-      <img src={aegisLogo} alt="Aegis Coworking" className="logo-img" width="1254" height="1254" decoding="async" />
-      AEGIS <span className="logo-accent">COWORKING</span>
-    </div>
+    <img
+      src={aegisLogo}
+      alt="Aegis Coworking"
+      className="navbar-logo-img"
+      width="960"
+      height="258"
+      decoding="async"
+    />
   </Link>
 
 </div>
