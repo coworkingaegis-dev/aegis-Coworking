@@ -164,6 +164,8 @@
 .nyh-buttons {
   display: flex;
   flex-wrap: wrap;
+    justify-content: center;
+  justify-content: center;
   gap: 14px;
   margin-top: 28px;
 }
