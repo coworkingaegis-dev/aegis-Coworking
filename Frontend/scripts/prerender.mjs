@@ -25,7 +25,7 @@ const STATIC_ROUTES = [
   '/',
   '/about',
   '/contact',
-  '/office-space',
+'/coworking',
   '/day-pass',
   '/meeting-room',
   '/virtual-office',
@@ -163,7 +163,7 @@ console.log(`\nPrerendering complete: ${ALL_ROUTES.length} routes + 404 page.`)
 const STATIC_SITEMAP_META = {
   '/': { changefreq: 'weekly', priority: '1.0' },
   '/about': { changefreq: 'monthly', priority: '0.8' },
-  '/office-space': { changefreq: 'monthly', priority: '0.9' },
+ '/coworking': { changefreq: 'monthly', priority: '0.9' },
   '/private-office': { changefreq: 'monthly', priority: '0.9' },
   '/virtual-office': { changefreq: 'monthly', priority: '0.9' },
   '/addax-tower-al-reem-island': { changefreq: 'monthly', priority: '0.9' },
