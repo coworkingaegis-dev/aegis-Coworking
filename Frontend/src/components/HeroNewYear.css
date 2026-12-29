@@ -2,7 +2,7 @@
 .nyh {
   position: relative;
   overflow: hidden;
-  min-height: max(640px, 44vw);
+  min-height: max(640px, 44vw, 100vh);
   padding: 82px 0 0;
   box-sizing: border-box;
   background:
@@ -116,7 +116,7 @@
   mask-composite: intersect;
 }
 .nyh-text {
-  padding-top: clamp(56px, 4.6vw, 96px);
+   padding-top: clamp(56px, 11vh, 130px);
   text-align: left;
 }
 .nyh-text h1 {
