@@ -152,13 +152,13 @@
 .nyh-row p {
   margin: 0;
   color: #d5e3ee;
-  font-size: clamp(14px, 1.12vw, 18px);
+    font-size: clamp(13.5px, 0.98vw, 16px);
   line-height: 1.5;
 }
 .nyh-row strong {
   display: block;
   color: #fff;
-  font-size: clamp(17px, 1.42vw, 23px);
+  font-size: clamp(16px, 1.22vw, 20px);
   font-weight: 700;
 }
 .nyh-buttons {
