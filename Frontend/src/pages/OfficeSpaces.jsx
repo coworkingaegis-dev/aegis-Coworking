@@ -203,7 +203,7 @@ function OfficeSpaces() {
   return (
     <div className="App">
       <Helmet>
-        <title>Office Space for Rent in ADGM, Addax Tower from AED 1,000</title>
+        <title>Coworking in ADGM, Addax Tower from AED 1,000</title>
       <meta name="description" content="Office space in ADGM from AED 1,000: Flexi Desk (hot desk) AED 1,000, Dedicated Desk AED 1,150. Offices for rent in Addax Tower, Al Reem Island." />
         <link rel="canonical" href="https://www.aegiscoworking.ae/office-space" />
        <meta property="og:title" content="Coworking in ADGM, Addax Tower from AED 1,000" />
