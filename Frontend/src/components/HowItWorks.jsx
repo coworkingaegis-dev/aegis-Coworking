@@ -53,7 +53,8 @@ function HowItWorks() {
     <section className="how-works">
       <div className="how-works-head">
         <span className="contact-eyebrow">HOW IT WORKS</span>
-        <h2>How to Get Your Dedicated Desk in ADGM</h2>
+                <h2>How to Get Your Workspace in ADGM</h2>
+      
         <p>Here is how it goes, from your first message to your first day.</p>
       </div>
 
