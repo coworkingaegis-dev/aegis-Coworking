@@ -33,6 +33,7 @@ const STATIC_ROUTES = [
   '/pricing',
   '/blogs',
   '/privacy-policy',
+    '/terms-and-conditions',
   '/addax-tower-al-reem-island',
 
 ]
