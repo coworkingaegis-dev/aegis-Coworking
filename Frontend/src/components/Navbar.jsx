@@ -157,7 +157,7 @@ const toggleWhatWeOffer = () => {
    const audiences = [
 
 { title: 'Freelancers', subtitle: 'Flexible desks for solo professionals', to: '/coworking' },
-{ title: 'Startups', subtitle: 'Room to grow, from one desk to a full team', to: to: '/coworking' },
+{ title: 'Startups', subtitle: 'Room to grow, from one desk to a full team', to: '/coworking' },
 { title: 'Individuals', subtitle: 'Flexible workspace access, no long-term commitment', to: '/day-pass' },
 { title: 'Small Businesses', subtitle: 'Dedicated space to run and scale your team', to: '/private-office' },
   ]
