@@ -121,7 +121,17 @@ const faqs = [
     q: "Does a dedicated desk qualify for an ADGM licence application?",
     a: "Yes. A dedicated desk at Aegis Coworking meets ADGM's physical office requirement and includes a registered ADGM business address at Addax Tower, Al Reem Island. You can use it for your ADGM commercial or Tech Start-Up licence application. Dedicated desks start from AED 1,150 per month.",
   }, 
- 
+   {
+    q: "Can I use an Aegis workspace for my ADGM licence and visas?",
+    a: "Yes, with a dedicated desk or private office. We prepare your lease agreement and register it on AccessRP, ADGM's property portal. Your visa allocation depends on your business activity and the space you lease, so tell us how many people you plan to hire. A flexi desk is for day-to-day work and does not carry visas. ADGM makes the final decision on every licence and visa. See how many visas you get per desk.",
+    aDisplay: (
+      <>
+        Yes, with a <Link to="/coworking" className="inline-link">dedicated desk</Link> or{' '}
+        <Link to="/private-office" className="inline-link">private office</Link>. We prepare your lease agreement and register it on AccessRP, ADGM's property portal. Your visa allocation depends on your business activity and the space you lease, so tell us how many people you plan to hire. A flexi desk is for day-to-day work and does not carry visas. ADGM makes the final decision on every licence and visa. See{' '}
+        <Link to="/blog/adgm-coworking-visa-quota-employees-per-desk" className="inline-link">how many visas you get per desk</Link>.
+      </>
+    ),
+  },
 
     {
     q: "Which desk does a Tech Start-Up licence need?",
