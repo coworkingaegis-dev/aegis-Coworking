@@ -112,23 +112,55 @@
 /* Tablet and mobile */
 @media (max-width: 900px) {
   .hero-newyear .hero-top {
-    padding: 122px 0 12px;
+    padding: 126px 0 14px;
+    border-bottom: 3px solid #e0b85a;
   }
   .hero-newyear .hero-content h1 {
-    margin: 0 0 8px;
-    font-size: clamp(1.6rem, 7.8vw, 3rem);
+    margin: 0 0 14px;
+    font-size: clamp(1.7rem, 8.6vw, 3.2rem);
+    line-height: 1.15;
     letter-spacing: -1px;
   }
   .hero-newyear .hero-line-break {
     display: inline;
   }
   .hero-newyear .hero-text {
-    padding: 28px 20px 32px;
+    padding: 20px 16px 28px;
   }
+
+  /* Each paragraph in its own white card */
   .hero-newyear .hero-content p.hero-intro,
-  .hero-newyear .hero-content .hero-partner-block p {
+  .hero-newyear .hero-content .hero-partner-block p,
+  .hero-newyear .hero-content .hero-partner-block p:last-child {
+    margin: 0 0 14px;
+    padding: 20px 18px;
+    border: 1px solid #e5e2da;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(20, 20, 20, 0.05);
     font-size: 15px;
     line-height: 1.7;
     text-align: left;
+  }
+  .hero-newyear .hero-content .hero-partner-block p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* View Desk Prices on its own line */
+  .hero-newyear .hero-intro .hero-partner-link {
+    display: block;
+    margin-top: 12px;
+  }
+  .hero-newyear .hero-partner-block .hero-partner-link {
+    white-space: normal;
+  }
+}
+
+/* Phones: bigger GIF */
+@media (max-width: 600px) {
+  .hero-newyear .ny-banner-img {
+    width: 114%;
+    max-width: none;
+    margin: 0 -7%;
   }
 }
