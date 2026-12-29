@@ -16,7 +16,7 @@ function LocationHighlight() {
             <div className="address-icon">📍</div>
             <div>
               <strong>Addax Tower</strong>
-              <span>Al Reem Island, Abu Dhabi, United Arab Emirates</span>
+<span>Office 3812 & 1912, Al Reem Island, Abu Dhabi, United Arab Emirates</span>
             </div>
           </div>
           <div className="location-stats">
