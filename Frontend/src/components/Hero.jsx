@@ -195,14 +195,7 @@ function HeroNewYear() {
             <Link to="/contact" className="nyh-button">
               Book a Free Tour <span aria-hidden="true">→</span>
             </Link>
-            <a
-              href="https://www.bayana.ae/"
-              target="_blank"
-              rel="noopener"
-              className="nyh-button nyh-button-outline"
-            >
-              Company Setup
-            </a>
+           
           </div>
         </div>
       </div>
