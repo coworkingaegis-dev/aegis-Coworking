@@ -74,7 +74,7 @@ function Footer() {
       </div>
       <div className="footer-bottom">
         <p>© 2026 Aegis Coworking. Aegis is an ADGM-licensed workspace provider (License No.39469) and does not issue Government licenses. This website is not operated  by Abu Dhabi Global Market or any of its authorities.</p>
-       <p>Terms & Conditions&nbsp;&nbsp;·&nbsp;&nbsp;<Link to="/privacy-policy">Privacy Policy</Link></p>
+      <p><Link to="/terms-and-conditions">Terms & Conditions</Link>&nbsp;&nbsp;·&nbsp;&nbsp;<Link to="/privacy-policy">Privacy Policy</Link></p>
       </div>
     </footer>
   )
