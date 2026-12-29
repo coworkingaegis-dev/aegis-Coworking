@@ -7050,3 +7050,24 @@ html, body {
   .oeb-box,
   .oeb-toggle { animation: none; }
 }
+
+
+
+/* ===== NEW NAVBAR LOGO ===== */
+.navbar-logo-img {
+  display: block;
+  width: auto;
+  height: 66px;
+}
+@media (max-width: 1340px) {
+  .navbar-logo-img {
+    height: 46px;
+    margin: 10px 0;
+  }
+}
+@media (max-width: 900px) {
+  .navbar-logo-img {
+    height: 44px;
+    margin: 0;
+  }
+}
