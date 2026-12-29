@@ -196,6 +196,9 @@ function Home() {
       <Navbar />
       <Hero />
         <AdgmIntro />
+
+        <HowItWorks />
+<SetupSupport />
       <Reveal><Services /></Reveal>
               
             {/* <Reveal delay={0.1}><CompanySetup /></Reveal> */}
@@ -203,8 +206,7 @@ function Home() {
            
       
       <Reveal delay={0.1}><WhyChooseUs /></Reveal>
-        <HowItWorks />
-<SetupSupport />
+        
       <Reveal delay={0.1}>
         <ImageBanner image={homeBannerImage} alt="Aegis Coworking workspace with Abu Dhabi skyline view in ADGM" width={1024} height={683} />
       </Reveal>
