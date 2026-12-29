@@ -193,7 +193,7 @@ function HeroNewYear() {
 
           <div className="nyh-buttons">
             <Link to="/contact" className="nyh-button">
-              Book a Free Tour <span aria-hidden="true">→</span>
+              CLAIM 2027 OFFER <span aria-hidden="true">→</span>
             </Link>
            
           </div>
