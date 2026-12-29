@@ -59,3 +59,38 @@ function TermsAndConditions() {
       <Navbar />
 
       <main className="terms">
+        <header className="terms-hero">
+          <h1>Terms and Conditions</h1>
+          <p>These terms apply when you use Aegis Coworking in Addax Tower, ADGM.</p>
+          <span>Last updated: 29 December 2026</span>
+        </header>
+
+        <div className="terms-grid">
+          {terms.map((t) => (
+            <section className="terms-card" key={t.title}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d={t.icon} /></svg>
+              <h2>{t.title}</h2>
+              <p>{t.text}</p>
+            </section>
+          ))}
+        </div>
+
+        <div className="terms-help">
+          <div>
+            <h2>Have a question?</h2>
+            <p>
+              Email <a href="mailto:contact@aegiscoworking.ae">contact@aegiscoworking.ae</a> or call{' '}
+              <a href="tel:+971503926316">+971 50 392 6316</a>. To see how we handle your data, read
+              our <Link to="/privacy-policy">Privacy Policy</Link>.
+            </p>
+          </div>
+          <Link to="/contact" className="terms-button">Contact Us</Link>
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  )
+}
+
+export default TermsAndConditions
