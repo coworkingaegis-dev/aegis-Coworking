@@ -93,7 +93,7 @@ const faqs = [
     aDisplay: (
       <>
         Yes. AccessRP also handles lease renewals and modifications. If you move from a{' '}
-        <Link to="/office-space" className="inline-link">desk</Link> to a{' '}
+        <Link to="/coworking" className="inline-link">desk</Link> to a{' '}
         <Link to="/private-office" className="inline-link">private office</Link>, our team updates your
         registration on AccessRP for you.
       </>
