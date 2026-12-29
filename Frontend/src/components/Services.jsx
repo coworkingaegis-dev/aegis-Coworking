@@ -4,7 +4,7 @@ const services = [
   {
     icon: "🏢",
     title: "DESK SPACE IN ADGM",
-    link: "/office-space",
+    link: "/coworking",
   },
   {
     icon: "🎟️",
