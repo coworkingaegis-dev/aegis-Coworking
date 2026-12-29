@@ -2,29 +2,52 @@ import { Link } from 'react-router-dom'
 import loungeImage from '../assets/business-lounge-adgm-abu-dhabi-view.webp'
 import './HowItWorks.css'
 
+// const steps = [
+//   {
+//     title: 'Tell Us What You Need',
+//     text: 'Share your licence type and team size, or drop by Addax Tower. We will suggest the right desk or office and send you a clear proposal.',
+//   },
+//   {
+//     title: 'Confirm Your Plan',
+//     text: 'Happy with the proposal? Approve it, make your payment and your dedicated desk in ADGM is reserved.',
+//   },
+//   {
+//     title: 'Send Your KYC Documents',
+//     text: 'We need a few company and shareholder documents. Once we have them all, checks usually take 3 to 4 working hours.',
+//   },
+//   {
+//     title: 'Sign Your Lease Agreement',
+//     text: 'You sign, we countersign, and your lease is ready to submit with your ADGM licence application.',
+//   },
+//   {
+//     title: 'Get Licensed and Settle In',
+//     text: 'Your desk is ready for you. When ADGM issues your licence, we register your lease on AccessRP.',
+//   },
+// ]
+
+
 const steps = [
   {
-    title: 'Tell Us What You Need',
-    text: 'Share your licence type and team size, or drop by Addax Tower. We will suggest the right desk or office and send you a clear proposal.',
+    title: 'Tell Us How You Work',
+    text: 'Is it just you, or a growing team? Do you need an ADGM licence, or simply a good place to work? Tell us and we will suggest what fits.',
   },
   {
-    title: 'Confirm Your Plan',
-    text: 'Happy with the proposal? Approve it, make your payment and your dedicated desk in ADGM is reserved.',
+    title: 'Choose Your Space',
+    text: 'Pick a flexi desk, dedicated desk or private office. We send you a clear proposal, so you know the cost before you decide.',
   },
   {
-    title: 'Send Your KYC Documents',
-    text: 'We need a few company and shareholder documents. Once we have them all, checks usually take 3 to 4 working hours.',
+    title: 'Share Your Documents',
+    text: 'If you are taking a lease, we will ask for a few company and shareholder documents. Once we have them all, checks usually take 3 to 4 working hours.',
   },
   {
-    title: 'Sign Your Lease Agreement',
-    text: 'You sign, we countersign, and your lease is ready to submit with your ADGM licence application.',
+    title: 'Sign Your Lease',
+    text: 'You sign, we countersign, and you have a signed lease for your ADGM licence application.',
   },
   {
-    title: 'Get Licensed and Settle In',
-    text: 'Your desk is ready for you. When ADGM issues your licence, we register your lease on AccessRP.',
+    title: 'Move In and Get to Work',
+    text: 'Settle in and meet your neighbours. When ADGM issues your licence, we register your lease on AccessRP.',
   },
 ]
-
 function HowItWorks() {
   return (
     <section className="how-works">
