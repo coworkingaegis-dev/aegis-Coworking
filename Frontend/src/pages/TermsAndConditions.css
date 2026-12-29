@@ -1,83 +1,170 @@
 .terms {
-  box-sizing: border-box;
-  max-width: 980px;
-  margin: 0 auto;
-  padding: 146px 24px 80px;
+  padding-bottom: 72px;
+  background: #f7f5f0;
   text-align: left;
 }
-.terms h1 {
+
+/* Green banner */
+.terms-hero {
+  padding: 142px 24px 116px;
+  background: linear-gradient(135deg, #123a2a, #1f5c46 60%, #2d7a5e);
+  text-align: center;
+}
+.terms-hero h1 {
   margin: 0 0 12px;
-  color: #1a1a1a;
-  font-size: 40px;
+  color: #fff;
+  font-size: 44px;
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -1px;
 }
-.terms-intro {
-  margin: 0 0 36px;
-  color: #5c5c5c;
+.terms-hero p {
+  margin: 0 0 20px;
+  color: #dcebe4;
   font-size: 17px;
   line-height: 1.6;
 }
-.terms-intro span {
-  display: block;
-  margin-top: 4px;
-  font-size: 14px;
+.terms-hero span {
+  display: inline-block;
+  padding: 7px 18px;
+  border: 1px solid #e0b85a;
+  border-radius: 999px;
+  color: #f3d58f;
+  font-size: 13.5px;
+  font-weight: 600;
 }
 
-/* Heading on the left, text on the right */
-.terms-row {
+/* Six cards */
+.terms-grid {
   display: grid;
-  grid-template-columns: 250px 1fr;
-  gap: 32px;
-  padding: 26px 0;
-  border-top: 1px solid #e5e2da;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: -62px auto 0;
+  padding: 0 24px;
 }
-.terms-row h2 {
-  margin: 0;
-  color: #1f5c46;
-  font-size: 19px;
-  font-weight: 700;
-  line-height: 1.4;
+.terms-card {
+  padding: 30px 28px;
+  border: 1px solid #e5e2da;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(20, 20, 20, 0.07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.terms-row p {
-  margin: 0;
-  color: #444;
-  font-size: 16px;
-  line-height: 1.7;
+.terms-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 38px rgba(20, 20, 20, 0.12);
 }
-.terms-end {
-  margin: 0;
-  padding: 24px 28px;
+.terms-card svg {
+  box-sizing: border-box;
+  width: 52px;
+  height: 52px;
+  padding: 13px;
   border-radius: 14px;
-  background: #f7f5f0;
-  color: #444;
-  font-size: 16px;
-  line-height: 1.7;
+  background: #e3efe9;
+  fill: none;
+  stroke: #1f5c46;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
-.terms-end a {
-  color: #1f5c46;
-  font-weight: 700;
+.terms-card h2 {
+  margin: 16px 0 8px;
+  color: #1a1a1a;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.terms-card p {
+  margin: 0;
+  color: #555;
+  font-size: 15.5px;
+  line-height: 1.7;
 }
 
-/* Mobile */
-@media (max-width: 700px) {
+/* Contact bar */
+.terms-help {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  box-sizing: border-box;
+  max-width: 1152px;
+  margin: 28px auto 0;
+  padding: 30px 34px;
+  border-radius: 20px;
+  background: #1f5c46;
+}
+.terms-help h2 {
+  margin: 0 0 6px;
+  color: #fff;
+  font-size: 21px;
+  font-weight: 800;
+}
+.terms-help p {
+  margin: 0;
+  color: #dcebe4;
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+.terms-help p a {
+  color: #fff;
+  font-weight: 700;
+}
+.terms-button {
+  flex: none;
+  padding: 15px 34px;
+  border-radius: 999px;
+  background: #fff;
+  color: #1f5c46;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.terms-button:hover {
+  background: #f1e3c2;
+}
+
+/* Tablet and mobile */
+@media (max-width: 1200px) {
+  .terms-help {
+    margin: 28px 24px 0;
+  }
+}
+@media (max-width: 1000px) {
+  .terms-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 640px) {
   .terms {
-    padding: 128px 18px 56px;
+    padding-bottom: 48px;
   }
-  .terms h1 {
-    font-size: 30px;
+  .terms-hero {
+    padding: 128px 18px 96px;
   }
-  .terms-row {
+  .terms-hero h1 {
+    font-size: 31px;
+  }
+  .terms-hero p {
+    font-size: 16px;
+  }
+  .terms-grid {
     grid-template-columns: 1fr;
-    gap: 8px;
-    padding: 20px 0;
+    gap: 14px;
+    padding: 0 16px;
   }
-  .terms-row p,
-  .terms-end {
-    font-size: 15.5px;
+  .terms-card {
+    padding: 24px 20px;
   }
-  .terms-end {
-    padding: 20px;
+  .terms-help {
+    display: block;
+    margin: 18px 16px 0;
+    padding: 26px 20px;
+  }
+  .terms-button {
+    display: inline-block;
+    margin-top: 18px;
   }
 }
