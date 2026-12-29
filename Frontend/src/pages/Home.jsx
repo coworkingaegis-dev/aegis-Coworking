@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Hero from '../components/Hero'
 import Services from '../components/Services'
+import AdgmIntro from '../components/AdgmIntro'
 // import CompanySetup from '../components/CompanySetup'
 import WhyChooseUs from '../components/WhyChooseUs'
 import ImageBanner from '../components/ImageBanner'
@@ -193,6 +194,7 @@ function Home() {
       <Navbar />
       <Hero />
       <Reveal><Services /></Reveal>
+              <AdgmIntro />
             {/* <Reveal delay={0.1}><CompanySetup /></Reveal> */}
 
            
