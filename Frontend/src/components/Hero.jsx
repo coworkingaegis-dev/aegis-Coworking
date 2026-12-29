@@ -127,7 +127,7 @@
 
 import { Link } from 'react-router-dom'
 import newYearBanner from '../assets/happy-new-year-2027.gif'
-import skyline from '../assets/adgm-skyline.svg'
+import skyline from '../assets/new-year-skyline.svg'
 import './HeroNewYear.css'
 
 function Firework({ className }) {
