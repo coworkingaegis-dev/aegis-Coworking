@@ -9,7 +9,7 @@ function DeskPricing() {
       </div>
       <div className="desk-details">
 
-        <h2>DEDICATED DESK SPACE ADGM</h2>
+        <h2>DEDICATED DESK IN ADGM</h2>
         <p className="desk-eyebrow">Your own permanent workspace</p>
         <p className="desk-desc">
          A Dedicated Desk in Abu Dhabi Global Market (ADGM) offers a permanent, dedicated workspace in one of Abu Dhabi's most established business districts. If you work in ADGM regularly and want a workspace that is always yours, a Dedicated Desk provides the convenience and consistency of a personal workspace at a much lower cost. <strong>Only AED 150 more than a Flexi Desk — making it an excellent option for regular users.</strong>
